@@ -9,4 +9,4 @@
 - [API Testing - Trainer - Suresh Repo](https://github.com/sureshdtrainer/apitesting)
 
 # Training Date
-25-09-2025 -> 27-09-2025
+24-09-2025 -> 26-09-2025
